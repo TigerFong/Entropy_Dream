@@ -148,64 +148,67 @@ body.hud-hidden #hud,body.hud-hidden #topbar{opacity:0;}
 #title{
   position:fixed;z-index:50;inset:0;
   display:flex;align-items:center;justify-content:center;
-  padding:8vh 24px;
-  background:
-    radial-gradient(120% 90% at 50% 46%,rgba(10,26,42,.30) 0%,rgba(4,8,14,.72) 62%,rgba(4,8,14,.92) 100%);
-  transition:opacity 1.5s var(--ease),filter 1.5s var(--ease),transform 1.5s var(--ease);
+  padding:40px 28px;
+  background:radial-gradient(90% 80% at 50% 44%,rgba(8,20,32,.18) 0%,rgba(4,8,14,.58) 100%);
+  transition:opacity 1.6s var(--ease),filter 1.6s var(--ease);
 }
-#title.gone{opacity:0;pointer-events:none;filter:blur(16px);transform:scale(1.05);}
+#title.gone{opacity:0;pointer-events:none;filter:blur(18px);}
+
 .title-inner{
   display:flex;flex-direction:column;align-items:center;
-  text-align:center;max-width:640px;
+  text-align:center;max-width:560px;
   animation:rise 2.2s var(--ease) both;
 }
-@keyframes rise{from{opacity:0;transform:translateY(18px);filter:blur(9px);}to{opacity:1;transform:none;filter:blur(0);}}
+@keyframes rise{from{opacity:0;transform:translateY(18px);filter:blur(10px);}to{opacity:1;transform:none;filter:blur(0);}}
 
 .eyebrow{
   font-size:.66rem;letter-spacing:.42em;
-  color:rgba(137,194,217,.62);
+  color:rgba(137,194,217,.58);
   margin-bottom:34px;
 }
 #title h1{
-  font-size:clamp(3.4rem,13vw,6.6rem);
-  font-weight:200;letter-spacing:.34em;
-  text-indent:.34em;
-  line-height:1;
-  color:var(--silver);
-  text-shadow:0 0 60px rgba(137,194,217,.42),0 0 140px rgba(36,66,94,.6);
+  font-size:clamp(3.2rem,9vw,5.4rem);
+  font-weight:200;letter-spacing:.42em;text-indent:.42em;
+  line-height:1.12;
+  color:rgba(244,250,255,.94);
+  text-shadow:0 0 42px rgba(137,194,217,.28);
 }
 .latin{
   font-family:var(--latin);font-style:italic;font-weight:300;
-  font-size:clamp(.9rem,2.6vw,1.16rem);
-  letter-spacing:.44em;text-indent:.44em;
-  color:rgba(137,194,217,.66);
-  margin-top:20px;
+  font-size:clamp(.86rem,1.8vw,1.08rem);
+  letter-spacing:.42em;text-indent:.42em;
+  color:rgba(137,194,217,.56);
+  margin-top:12px;
 }
 .rule{
-  width:1px;height:56px;margin:34px 0;
-  background:linear-gradient(to bottom,transparent,rgba(137,194,217,.55),transparent);
+  width:1px;height:54px;margin:32px 0;
+  background:linear-gradient(to bottom,rgba(137,194,217,0),rgba(137,194,217,.42),rgba(137,194,217,0));
 }
 .lede{
-  font-size:1rem;letter-spacing:.34em;
-  color:rgba(240,248,255,.8);
-}
-.enter{
-  margin-top:44px;
-  font-size:.78rem;letter-spacing:.34em;
-  color:rgba(207,233,255,.86);
-  animation:invite 4.2s ease-in-out infinite;
-}
-@keyframes invite{0%,100%{opacity:.9;}50%{opacity:.34;}}
-.keys{
-  margin-top:26px;
-  font-size:.62rem;letter-spacing:.2em;line-height:2;
-  color:rgba(137,194,217,.5);
+  font-size:.94rem;font-weight:300;letter-spacing:.3em;text-indent:.3em;
+  color:rgba(236,246,255,.86);
 }
 .memory{
-  margin-top:22px;
-  font-size:.68rem;letter-spacing:.3em;
-  color:rgba(128,144,160,.8);
+  margin-top:20px;
+  font-size:.68rem;letter-spacing:.26em;
+  color:rgba(148,176,196,.68);
   font-style:italic;
+}
+.enter{
+  margin-top:34px;
+  padding:11px 28px;
+  font-size:.74rem;letter-spacing:.28em;text-indent:.28em;
+  color:rgba(232,246,255,.86);
+  border:1px solid rgba(137,194,217,.36);
+  border-radius:999px;
+  background:rgba(8,20,32,.32);
+  animation:inviteFade 4.4s ease-in-out infinite;
+}
+@keyframes inviteFade{0%,100%{opacity:.95;}50%{opacity:.52;}}
+.keys{
+  margin-top:20px;
+  font-size:.62rem;letter-spacing:.22em;
+  color:rgba(137,194,217,.46);
 }
 
 /* ---------- 轉場黑幕 ---------- */
