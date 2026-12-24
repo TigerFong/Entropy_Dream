@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>熵夢 — Entropy Dream</title>
+<meta name="description" content="一場關於熱力學第二定律的夢：推開霧氣，凝聚冰晶，看著清晰彌散於無形。" />
+<meta name="theme-color" content="#04080e" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=Noto+Serif+TC:wght@200;300;400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body class="state-title">
+
+<canvas id="scene" aria-label="熵夢：可互動的霧與冰晶"></canvas>
+
+<div id="cursor" aria-hidden="true"><i></i></div>
+<div id="fade" aria-hidden="true"></div>
+
+<header id="topbar">
+  <div id="mark">
+    <span class="mark-zh">熵夢</span>
+    <span class="mark-en">Entropy&nbsp;Dream</span>
+  </div>
+  <button id="sound" type="button" aria-pressed="true" title="聲音開關（M）">
+    <i class="dot" aria-hidden="true"></i>
+    <span class="label">聲音</span>
+    <span class="state">開</span>
+  </button>
+</header>
+
+<main id="hud">
+  <p id="caption">這裡曾經有過形狀。</p>
+  <p id="hint">移動推開霧氣 · 點擊凝聚冰晶 · 長按維持清晰 · 滾輪改變深淺</p>
+</main>
+
+<section id="title">
+  <div class="title-inner">
+    <p class="eyebrow">熱力學第二定律 · 一場不可逆的夢</p>
+    <h1>熵夢</h1>
+    <p class="latin">Entropy&nbsp;Dream</p>
+    <div class="rule" aria-hidden="true"></div>
+    <p class="lede">這裡曾經有過形狀。</p>
+    <p class="enter">點擊任何一處，開始一場夢</p>
+    <p class="keys">移動推霧 · 點擊凝聚 · 長按維持 · 滾輪深淺 · M 靜音 · H 隱藏介面</p>
+    <p class="memory" id="memory" hidden>夢記得你曾來過。</p>
+  </div>
+</section>
+
+<div id="fallback" hidden>
+  <div class="fallback-inner">
+    <h2>夢無法在此處成形</h2>
+    <p>你的瀏覽器未能啟動 WebGL。請開啟硬體加速，或改用其他瀏覽器，再入夢一次。</p>
+  </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>window.THREE||document.write('<script src="https://unpkg.com/three@0.128.0/build/three.min.js"><\/script>');</script>
+<script src="script.js"></script>
+</body>
+</html>
